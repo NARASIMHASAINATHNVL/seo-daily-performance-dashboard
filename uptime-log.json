@@ -7559,7 +7559,15 @@
       "httpStatus": 200,
       "responseMs": 163,
       "error": null
+    },
+    {
+      "url": "https://www.bankbazaar.com/",
+      "timestamp": "2026-11-29T22:47:59+00:00",
+      "ok": true,
+      "httpStatus": 200,
+      "responseMs": 305,
+      "error": null
     }
   ],
-  "lastUpdated": "2026-11-29T16:23:25+00:00"
+  "lastUpdated": "2026-11-29T22:47:59+00:00"
 }
