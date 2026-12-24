@@ -2,14 +2,6 @@
   "checks": [
     {
       "url": "https://www.bankbazaar.com/",
-      "timestamp": "2026-08-14T22:57:11+00:00",
-      "ok": true,
-      "httpStatus": 200,
-      "responseMs": 178,
-      "error": null
-    },
-    {
-      "url": "https://www.bankbazaar.com/",
       "timestamp": "2026-08-14T23:29:50+00:00",
       "ok": true,
       "httpStatus": 200,
@@ -7999,7 +7991,15 @@
       "httpStatus": 200,
       "responseMs": 175,
       "error": null
+    },
+    {
+      "url": "https://www.bankbazaar.com/",
+      "timestamp": "2026-12-24T15:55:43+00:00",
+      "ok": true,
+      "httpStatus": 200,
+      "responseMs": 126,
+      "error": null
     }
   ],
-  "lastUpdated": "2026-12-24T08:36:58+00:00"
+  "lastUpdated": "2026-12-24T15:55:43+00:00"
 }
